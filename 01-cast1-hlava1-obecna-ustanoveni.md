@@ -2551,7 +2551,7 @@ Předběžné otázky řešte samostatně, ale respektujte pravomocná rozhodnut
 
 Implementace **čl. 267 SFEU** (řízení o předběžné otázce).
 
-Pokud trestní soud (lze i v přípravném řízení? — sporné, ÚS v Pl. ÚS 36/15 dovodil, že nikoli) řeší otázku **výlučně v pravomoci Soudního dvora EU**, podá žádost SDEU a **přeruší trestní řízení** (§ 173 v přípravném, § 224 v hlavním líčení — analogicky).
+Pokud trestní soud (lze i v přípravném řízení? — sporné) řeší otázku **výlučně v pravomoci Soudního dvora EU**, podá žádost SDEU a **přeruší trestní řízení** (§ 173 v přípravném, § 224 v hlavním líčení — analogicky).
 
 **Závaznost rozhodnutí SDEU** pro všechny OČTŘ — odst. 4.
 
@@ -2567,13 +2567,13 @@ Předběžná otázka je typická pro výklad nařízení EPPO, směrnic v oblas
 - *Komentované ustanovení:* § 9a — položení žádosti SDEU u otázek výlučně v jeho pravomoci, přerušení trestního řízení, závaznost rozhodnutí SDEU pro OČTŘ.
 - *Související ustanovení téhož zákona:* § 9 (předběžné otázky obecně), § 173, § 224 (přerušení).
 - *Související předpisy:* čl. 267 SFEU, nařízení 2017/1939 (EPPO).
-- *Judikatura:* Pl. ÚS 36/15 (citováno — sporné položení v přípravném řízení); doktrína acte clair (CILFIT) jako mez povinnosti předložit.
+- *Judikatura:* doktrína acte clair (CILFIT) jako mez povinnosti předložit.
 
 **4. Subsumpce.** Jde-li o otázku výkladu unijního práva výlučně v pravomoci SDEU a její řešení je pro rozhodnutí nezbytné, soud (zejména poslední instance) položí předběžnou otázku a řízení přeruší; výsledek je závazný pro všechny OČTŘ.
 
 **5. Řešení.** Soud zformuluje otázku, přeruší řízení (§ 224) a vyčká rozhodnutí SDEU; poté podle něj rozhodne. Procesní krok: prověření, zda nejde o acte clair/acte éclairé, formulace otázky, přerušení.
 
-**6. Varianty.** (a) Je-li výklad zjevný (acte clair) nebo již SDEU rozhodnut, otázku pokládat netřeba. (b) Položení v přípravném řízení je sporné (Pl. ÚS 36/15) — zpravidla až v řízení před soudem.
+**6. Varianty.** (a) Je-li výklad zjevný (acte clair) nebo již SDEU rozhodnut, otázku pokládat netřeba. (b) Položení v přípravném řízení je sporné — zpravidla až v řízení před soudem.
 
 ### G. Protiargumenty a rizika
 

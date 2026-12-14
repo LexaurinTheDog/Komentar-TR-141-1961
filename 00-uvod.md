@@ -49,7 +49,7 @@ Přijat jako **zákon č. 141/1961 Sb.** dne **29. listopadu 1961**, účinný o
 - **Novela 539/2004 Sb.** — implementace **mezinárodní justiční spolupráce** (před vznikem zvláštního zákona ZMJS 104/2013 Sb.).
 - **Novely 2008–2010** (135/2008, 52/2009, 41/2009) — souvislost s **rekodifikací hmotného trestního práva** (TZ 40/2009 Sb. od 1. 1. 2010) — promítnutí nové terminologie (přečin / zločin / zvlášť závažný zločin) do TŘ.
 - **Novela 459/2011 Sb.** — adaptace na **TOPO** (zákon o trestní odpovědnosti právnických osob 418/2011 Sb.).
-- **Novely k odposlechům** — opakované (88a, 88b, 89a) v reakci na judikaturu ÚS (zejména Pl. ÚS 24/11, sp. zn. Pl. ÚS 42/15).
+- **Novely k odposlechům** — opakované (88a, 88b, 89a) v reakci na judikaturu ÚS (zejména Pl. ÚS 24/11).
 - **Novela 287/2018 Sb.** — implementace evropského vyšetřovacího příkazu (směrnice 2014/41/EU) v součinnosti se ZMJS.
 - **Novela 315/2019 Sb.** — souvislost s návrhem nového **zákona o státním zastupitelství** (změny v dohledu, hierarchii státního zastupitelství).
 - **Novela 165/2020 Sb.** — **digitalizace doručování**, posílení doručování datovou schránkou.

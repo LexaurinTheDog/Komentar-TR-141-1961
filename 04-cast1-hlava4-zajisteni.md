@@ -2278,7 +2278,7 @@ Definice zásilky je široká: zahrnuje vše dopravované jakýmkoli způsobem a
 
 ## Oddíl 7 — Odposlech a záznam telekomunikačního provozu (§ 88, § 88a)
 
-**Nejcitlivější procesní zásah** vedle vazby. Ústavní rámec **čl. 13 LZPS** (listovní tajemství) + **čl. 8 EÚLP** (soukromí). **Judikatura ÚS**: Pl. ÚS 24/11, Pl. ÚS 42/15, IV. ÚS 4609/12, II. ÚS 2806/08 (skupina nálezů).
+**Nejcitlivější procesní zásah** vedle vazby. Ústavní rámec **čl. 13 LZPS** (listovní tajemství) + **čl. 8 EÚLP** (soukromí). **Judikatura ÚS**: Pl. ÚS 24/11, II. ÚS 789/06, II. ÚS 2806/08 (skupina nálezů).
 
 ### § 88 — Odposlech a záznam telekomunikačního provozu
 
@@ -2377,7 +2377,7 @@ Dotčená osoba do **30 dnů** od obdržení informace → návrh na přezkum p�
 - *Komentované ustanovení:* § 88 odst. 1 — odposlech lze nařídit pro zločin s horní hranicí alespoň 8 let nebo pro TČ z katalogu (mj. § 329 TZ — zneužití pravomoci úřední osoby) za podmínky důvodného předpokladu významných skutečností a subsidiarity; in fine zákaz odposlechu komunikace obhájce–obviněný a povinnost záznam bezodkladně zničit; odst. 2 (příkaz soudce na návrh SZ, písemně, max. 4 měsíce); odst. 3–4 (průběžné vyhodnocování, prodlužování po 4 měsících); odst. 6–8 (důkazní použití, ničení, informování dotčené osoby); odst. 11 (přezkum NS).
 - *Související ustanovení téhož zákona:* § 88a (metadata), § 158d (sledování), § 314l a násl. (přezkum příkazu NS), § 89 a násl. (dokazování).
 - *Související předpisy:* čl. 13 LZPS (tajemství zpráv), čl. 8 EÚLP (soukromí); § 329 TZ; zákon č. 127/2005 Sb., o elektronických komunikacích.
-- *Judikatura:* *Pl. ÚS 24/11* (záruky uživatelů srovnatelné s § 88); *IV. ÚS 1556/07* (právo na ochranu tajemství telefonních zpráv je základním právem dle čl. 13 LZPS); skupina nálezů Pl. ÚS 42/15, IV. ÚS 4609/12, II. ÚS 2806/08 (přísné nároky na odůvodnění příkazu, subsidiaritu a přezkum).
+- *Judikatura:* *Pl. ÚS 24/11* (záruky uživatelů srovnatelné s § 88); *IV. ÚS 1556/07* (právo na ochranu tajemství telefonních zpráv je základním právem dle čl. 13 LZPS); skupina nálezů II. ÚS 789/06, II. ÚS 2806/08 (přísné nároky na odůvodnění příkazu, subsidiaritu a přezkum).
 
 **4. Subsumpce.** § 329 TZ je v katalogu § 88 odst. 1 → kvalifikační podmínka splněna i bez hranice 8 let. Subsidiarita: dosavadní důkazy nestačí a domluvu nelze zjistit jinak / jen podstatně ztíženě → splněna. Náležitosti příkazu (uživatelská adresa, osoba, doba max. 4 měsíce, konkrétní skutkové okolnosti) musí být v písemném odůvodnění. Zachycený hovor s obhájcem spadá pod zákaz odst. 1 in fine → bezodkladné zničení a zákaz použití.
 
